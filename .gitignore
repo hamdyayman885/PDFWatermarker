@@ -1,0 +1,17 @@
+# executables
+*.exe
+
+# build folders
+bin/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# temp
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
